@@ -20,4 +20,4 @@ EXPOSE 9000
 # Run the MCP auth server
 # Cloud Run will set PORT env var, bind to 0.0.0.0 to accept external connections
 # Note: --port flag will default to 9000, but can be overridden by PORT env var in the Python code
-CMD ["uv", "run", "mcp-67-as", "--host", "0.0.0.0"]
+CMD ["uv", "run", "mcp-67-demo-as", "--host", "0.0.0.0"]

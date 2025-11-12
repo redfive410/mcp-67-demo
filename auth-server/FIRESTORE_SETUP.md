@@ -202,7 +202,7 @@ export GCP_PROJECT_ID=your-project-id
 
 # Run auth server
 cd auth-server
-uv run mcp-67-as --port=9000
+uv run mcp-67-demo-as --port=9000
 ```
 
 ### Option 2: Use Production Firestore
@@ -216,7 +216,7 @@ export GCP_PROJECT_ID=your-project-id
 
 # Run auth server
 cd auth-server
-uv run mcp-67-as --port=9000
+uv run mcp-67-demo-as --port=9000
 ```
 
 ### Option 3: In-Memory Mode (for testing)
