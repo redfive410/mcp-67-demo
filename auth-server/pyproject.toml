@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-67-as = "mcp_simple_auth.auth_server:main"
+mcp-67-demo-as = "mcp_simple_auth.auth_server:main"
 
 [build-system]
 requires = ["hatchling"]
